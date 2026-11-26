@@ -1,21 +1,21 @@
 {
  "source": "Card check",
- "updated": "2026-11-16T02:30:00+08:00",
+ "updated": "2026-11-27T00:29:39+08:00",
  "items": [
   {
-   "id": "cg-20261116",
+   "id": "cg-20261127",
    "t": "Card guarantee changes",
-   "d": "Les Amis to card required; Odette after confirmation; Zén prices.",
+   "d": "7 venues added, 2 change status (Lantern, Lawry's).",
    "prio": "Medium",
-   "need": "Your approval for the three card-guarantee changes.",
-   "look": "Move Les Amis to card required. Add Odette once the restaurant confirms. Add the Zén prices.",
-   "where": "Card guarantee check report, 15 Nov 2026",
+   "need": "Your approval for the card-guarantee changes.",
+   "look": "Add card required: Ce La Vi, Atout, Magpie; Wah Lok (8+); PS.Cafe Palais Renaissance and Dempsey Hill (large groups). Lantern: no card to card required (hold may apply). Add deposit: Odette; Lawry's ($50 pp for 8+, app now says no card). Add the group-size notes from the report. Optional Les Amis note. Les Amis stays deposit.",
+   "where": "Card guarantee check report, 27 November 2026",
    "steps": [
-    "Review the three changes.",
+    "Review the changes.",
     "Tap Approve, then tell Claude \"go\"."
    ],
-   "added": "2026-11-16",
-   "changed": "2026-11-16",
+   "added": "2026-11-27",
+   "changed": "2026-11-27",
    "approve": true
   }
  ]
