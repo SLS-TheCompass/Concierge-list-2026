@@ -1,21 +1,21 @@
 {
  "source": "Card check",
- "updated": "2026-11-30T00:34:11+08:00",
+ "updated": "2026-12-04T00:16:37+08:00",
  "items": [
   {
-   "id": "cg-20261130",
+   "id": "cg-20261204",
    "t": "Card guarantee changes",
-   "d": "18 venues to update: 16 added, 2 change status (Lantern, Lawry's).",
+   "d": "19 venues to update: 18 added, 1 changes status (Lantern).",
    "prio": "Medium",
    "need": "Your approval for the card-guarantee changes.",
-   "look": "Lantern: no card to card. Add card: Ce La Vi, Atout, Magpie, Wah Lok (8+), PS.Cafe Palais Renaissance and Dempsey Hill (large groups), Singapore Martini Club, Araya, Pangium, Marguerite, Nae:um, Seroja, Monti at 1-Pavilion, SKAI Bar (5+ or special occasions). Add deposit: Odette, Lawry's (8+), Meta. Add the group-size notes. Les Amis and Labyrinth stay deposit. Your call, not included: SKAI, Level33, Shisen Hanten, FLNT, Fire.",
-   "where": "Card guarantee check report, 30 November 2026",
+   "look": "Lantern: no card to card. Add card: The Courtyard, Petra, Tamba, ATLAS (new); Ce La Vi, Atout, PS.Cafe Palais Renaissance and Dempsey Hill (9+), Singapore Martini Club, Araya, Pangium, Marguerite, Nae:um, Seroja, Monti at 1-Pavilion, SKAI Bar (5+ or special occasions). Add deposit: Lawry's (8+), Meta. Not reconfirmed, left out: Magpie, Wah Lok, Odette. Your call: SKAI, Level33, Shisen Hanten, FLNT, Fire, Hando.",
+   "where": "Card guarantee check report, 4 December 2026",
    "steps": [
     "Review the changes.",
     "Tap Approve, then tell Claude \"go\"."
    ],
-   "added": "2026-11-30",
-   "changed": "2026-11-30",
+   "added": "2026-12-04",
+   "changed": "2026-12-04",
    "approve": true
   }
  ]
